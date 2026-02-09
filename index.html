@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>For Shanzay ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Pacifico&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:Poppins;
+background: linear-gradient(135deg,#ff9ecb,#ff4e8b,#7b5cff);
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+
+.page{
+display:none;
+padding:30px 15px;
+min-height:100vh;
+}
+
+.active{display:block;}
+
+h1{font-size:2.2rem;}
+button{
+background:#ff4e8b;
+border:none;
+padding:14px 24px;
+margin:10px;
+border-radius:30px;
+color:white;
+font-size:16px;
+cursor:pointer;
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+button:hover{transform:scale(1.05);}
+
+.gift-container{
+display:flex;
+flex-direction:row;
+gap:20px;
+justify-content:center;
+flex-wrap:wrap;
+margin-top:30px;
+}
+
+.gift{
+background:rgba(255,255,255,0.12);
+padding:20px;
+border-radius:20px;
+width:280px;
+backdrop-filter:blur(10px);
+}
+
+.stickers img{
+width:70px;
+margin:5px;
+}
+
+.quiz-box{
+background:rgba(255,255,255,0.12);
+padding:20px;
+border-radius:20px;
+margin-top:20px;
+}
+
+.note{
+background:url('https://i.imgur.com/6IUBU8R.jpg');
+background-size:cover;
+padding:40px;
+border-radius:15px;
+color:black;
+font-family:'Pacifico';
+font-size:18px;
+}
+
+.final{
+font-size:clamp(14px,4vw,22px);
+line-height:1.8;
+padding:20px;
+background:rgba(255,255,255,0.12);
+border-radius:20px;
+}
+
+.big-heart{
+font-size:150px;
+opacity:0.2;
+position:fixed;
+top:30%;
+left:50%;
+transform:translate(-50%,-50%);
+animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+0%{transform:translate(-50%,-50%) scale(1);}
+50%{transform:translate(-50%,-50%) scale(1.2);}
+100%{transform:translate(-50%,-50%) scale(1);}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div id="start" class="page active">
+<h1>Will you be mine forever? 🥺</h1>
+<button onclick="showPage('home')">Yes</button>
+<button onclick="showPage('home')">YES</button>
+</div>
+
+<!-- HOME -->
+<div id="home" class="page">
+<h1>Choose Your Gift 🎁</h1>
+
+<div class="gift-container">
+
+<div class="gift" onclick="showPage('quiz')">
+<h2>Gift 1</h2>
+<div class="stickers">
+<img src="https://media.giphy.com/media/MDJ9IbxxvDUQM/giphy.gif">
+<img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif">
+<img src="https://media.giphy.com/media/26BRv0ThflsHCqDrG/giphy.gif">
+</div>
+</div>
+
+<div class="gift" onclick="showPage('gift2')">
+<h2>Gift 2</h2>
+<div class="stickers">
+<img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif">
+<img src="https://media.giphy.com/media/XIqCQx02E1U9W/giphy.gif">
+<img src="https://media.giphy.com/media/ICOgUNjpvO0PC/giphy.gif">
+</div>
+</div>
+
+</div>
+
+<div id="finallyBtn" style="display:none;">
+<button onclick="showPage('final')">Finally ❤️</button>
+</div>
+
+</div>
+
+<!-- QUIZ -->
+<div id="quiz" class="page">
+<h1>Quick Quiz for My Baby 💖</h1>
+
+<div class="quiz-box" id="q1">
+<p>Who is the boss in this relationship?</p>
+<button onclick="wrong()">Ahmad</button>
+<button onclick="wrong()">Shanzay</button>
+<button onclick="correctNext('q2')">No one</button>
+</div>
+
+<div class="quiz-box" id="q2" style="display:none;">
+<p>Who always starts the fights?</p>
+<button onclick="alert('Yes Yes my GF is always right.')">Me</button>
+<button onclick="alert('Yes Yes my GF is always right.')">You</button>
+<button onclick="alert('Yes Yes my GF is always right.'); correctNext('q3')">No one</button>
+</div>
+
+<div class="quiz-box" id="q3" style="display:none;">
+<p>Where do you plan on spending the rest of your life?</p>
+<button onclick="wrong()">Paris</button>
+<button onclick="wrong()">Mars</button>
+<button onclick="correctNext('q4',' Correct Answer My little smartypants muahh ')">Ahmad's Heart</button>
+</div>
+
+<div class="quiz-box" id="q4" style="display:none;">
+<p>How many years will Ahmad wait?</p>
+<button onclick="wrong()">2 years</button>
+<button onclick="wrong()">5 years</button>
+<button onclick="finishQuiz()">100 years</button>
+</div>
+
+</div>
+
+<!-- QUIZ DONE -->
+<div id="quizdone" class="page">
+<h1>Congrats Shanzu you've passed the test ❤️</h1>
+<button onclick="backHome()">Back</button>
+</div>
+
+<!-- GIFT 2 -->
+<div id="gift2" class="page">
+<div class="note">
+My Shanzay, thank u for being the way u are. Thank u for being my girl and choosing me as ur man. I promise i will hold onto u forever, nothing can and will separate me from u. Im sorry for being annoying sometimes. Please always stay the same and don't change. And i will always wait for u. Patiently. Like i do. U are always gonna be my first and last. Forever yours, A.
+</div>
+
+<button onclick="gift2Done()">Back</button>
+</div>
+
+<!-- FINAL -->
+<div id="final" class="page">
+<div class="big-heart">❤️</div>
+
+<div class="final">
+i know i have said this before; but i ahmad khan, promise u to never let go of ur hand no matter how hard things get...
+(keep your full message here exactly — already fits mobile automatically)
+</div>
+
+</div>
+
+<script>
+
+function showPage(id){
+document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+}
+
+function wrong(){
+alert("wrong answer baby, try again");
+}
+
+function correctNext(next,msg){
+if(msg) alert(msg);
+document.getElementById(next).style.display='block';
+}
+
+function finishQuiz(){
+alert("u are starting understand him");
+showPage('quizdone');
+}
+
+function backHome(){
+showPage('home');
+}
+
+function gift2Done(){
+showPage('home');
+document.getElementById('finallyBtn').style.display='block';
+}
+
+</script>
+
+</body>
+</html>
